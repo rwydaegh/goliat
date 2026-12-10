@@ -2,6 +2,10 @@
 
 GOLIAT is an automated Python framework for near-field and far-field dosimetric assessments using the Sim4Life simulation platform. It streamlines EMF exposure simulations for research and compliance.
 
+If you use GOLIAT in your research, please cite the [SoftwareX paper](https://doi.org/10.1016/j.softx.2026.103300).
+The paper describes the workflow and the near- and far-field studies run with
+[GOLIAT v1.6.0](https://github.com/rwydaegh/goliat/releases/tag/v1.6.0).
+
 ## Table of Contents
 
 <div class="grid cards" markdown>

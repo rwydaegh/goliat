@@ -7,8 +7,8 @@
 <table width="100%">
 <tr>
 <td width="50%" align="center">
-📄 <strong>Research Paper<br>
-<a href="https://doi.org/10.1088/1361-6560/ae97ac">Physics in Medicine &amp; Biology</a></strong>
+📄 <strong>Read the <a href="https://doi.org/10.1016/j.softx.2026.103300">GOLIAT software paper in SoftwareX</a></strong><br>
+<a href="https://doi.org/10.1088/1361-6560/ae97ac">Far-field study in Physics in Medicine &amp; Biology</a>
 </td>
 <td width="50%" align="center">
 🏆 <strong>Third Prize<br>
@@ -396,7 +396,23 @@ See [.github/CONTRIBUTING.md](.github/CONTRIBUTING.md) for detailed guidelines, 
 
 ## Citing
 
-If you use this software, please cite it as:
+If you use GOLIAT in your research, please cite the [SoftwareX paper](https://doi.org/10.1016/j.softx.2026.103300).
+
+```bibtex
+@article{Wydaeghe2027GOLIAT,
+  author  = {Wydaeghe, Robin and Stroobandt, Bram and Vermeeren, Günter and Tanghe, Emmeric and Guxens, Mònica and Joseph, Wout},
+  title   = {{GOLIAT}: A configurable workflow for near- and far-field {RF-EMF} dosimetry in {Sim4Life}},
+  journal = {SoftwareX},
+  year    = {2027},
+  volume  = {37},
+  pages   = {103300},
+  doi     = {10.1016/j.softx.2026.103300}
+}
+```
+
+The paper describes [GOLIAT v1.6.0](https://github.com/rwydaegh/goliat/releases/tag/v1.6.0).
+To reference a specific version of the software, use the corresponding release
+and version in the software citation.
 
 ```bibtex
 @software{Wydaeghe_GOLIAT,
@@ -408,7 +424,7 @@ If you use this software, please cite it as:
 }
 ```
 
-For other citation formats, please refer to the "Cite this repository" button on the main page of our GitHub repository.
+For other paper citation formats, use **Cite this repository** on GitHub.
 
 ## License
 

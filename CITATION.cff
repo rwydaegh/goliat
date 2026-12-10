@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it as below."
+message: "If you use GOLIAT in your research, please cite the SoftwareX paper."
 authors:
   - family-names: "Wydaeghe"
     given-names: "Robin"
@@ -8,3 +8,24 @@ version: 1.6.0
 date-released: 2026-11-16
 url: "https://github.com/rwydaegh/goliat"
 license: Apache-2.0
+preferred-citation:
+  type: article
+  title: "GOLIAT: A configurable workflow for near- and far-field RF-EMF dosimetry in Sim4Life"
+  authors:
+    - family-names: "Wydaeghe"
+      given-names: "Robin"
+    - family-names: "Stroobandt"
+      given-names: "Bram"
+    - family-names: "Vermeeren"
+      given-names: "Günter"
+    - family-names: "Tanghe"
+      given-names: "Emmeric"
+    - family-names: "Guxens"
+      given-names: "Mònica"
+    - family-names: "Joseph"
+      given-names: "Wout"
+  journal: "SoftwareX"
+  year: 2027
+  volume: 37
+  start: 103300
+  doi: "10.1016/j.softx.2026.103300"
