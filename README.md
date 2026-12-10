@@ -6,13 +6,17 @@
 
 <table width="100%">
 <tr>
-<td width="50%" align="center">
-📄 <strong>Read the <a href="https://doi.org/10.1016/j.softx.2026.103300">GOLIAT software paper in SoftwareX</a></strong><br>
-<a href="https://doi.org/10.1088/1361-6560/ae97ac">Far-field study in Physics in Medicine &amp; Biology</a>
+<td width="30%" align="center">
+<strong>Software paper</strong><br>
+<a href="https://doi.org/10.1016/j.softx.2026.103300">SoftwareX</a>
 </td>
-<td width="50%" align="center">
-🏆 <strong>Third Prize<br>
-<a href="https://sim4life.swiss/news/sim4life-news/meet-the-winners-sim4life-student-competition-2025">Sim4Life Student Competition 2025</a></strong>
+<td width="30%" align="center">
+<strong>Far-field study</strong><br>
+<a href="https://doi.org/10.1088/1361-6560/ae97ac">Phys. Med. Biol.</a>
+</td>
+<td width="40%" align="center">
+<strong>🏆 Third Prize · 2025</strong><br>
+<a href="https://sim4life.swiss/news/sim4life-news/meet-the-winners-sim4life-student-competition-2025">Sim4Life Student Competition</a>
 </td>
 </tr>
 </table>
